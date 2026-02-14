@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Para Yoselin ❤️</title>
+
+<style>
+body {
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to bottom, #ffccd5, #fff0f5);
+  padding: 30px;
+  margin: 0;
+}
+
+h1 {
+  color: #d6336c;
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.galeria img {
+  width: 250px;
+  border-radius: 20px;
+  margin: 10px;
+  box-shadow: 0px 8px 18px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+video {
+  width: 320px;
+  border-radius: 20px;
+  margin: 25px 0;
+  box-shadow: 0px 8px 18px rgba(0,0,0,0.3);
+}
+
+.mensaje {
+  font-size: 22px;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.7;
+  color: #444;
+}
+
+.pato {
+  font-size: 45px;
+  color: #d6336c;
+  font-weight: bold;
+  margin-top: 25px;
+  animation: latido 1.2s infinite;
+}
+
+@keyframes latido {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+button {
+  background-color: #d6336c;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 30px;
+  box-shadow: 0px 5px 12px rgba(0,0,0,0.2);
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #b02556;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Yoselin ❤️</h1>
+
+<!-- GALERÍA DE FOTOS -->
+<div class="galeria">
+  <img src="foto1.jpg">
+  <img src="foto2.jpg">
+  <img src="foto3.jpg">
+</div>
+
+<!-- VIDEO -->
+<video controls>
+  <source src="video.mp4" type="video/mp4">
+  Tu navegador no soporta video.
+</video>
+
+<!-- MENSAJE -->
+<div class="mensaje">
+Mi Yoselin, gracias por este tiempo tan hermoso a tu lado. 
+Cada día contigo es especial. 
+Te amo más de lo que imaginas 💖
+
+<br><br>
+
+Gracias por todos esos momentos compartidos, en los que siempre me la paso tan bien contigo. 
+Como siempre digo, somos el dúo dinamita 💥
+</div>
+
+<div class="pato">
+Mi pato 🥰
+</div>
+
+<!-- BOTÓN MÚSICA -->
+<button onclick="document.getElementById('musica').play()">
+Toca aquí mi amor 🎶
+</button>
+
+<audio id="musica" src="musica.mp3"></audio>
+
+</body>
+</html>
